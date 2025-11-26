@@ -1,0 +1,6 @@
+@AreTheyHere.API_HostAddress = http://localhost:5227
+
+GET {{AreTheyHere.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
